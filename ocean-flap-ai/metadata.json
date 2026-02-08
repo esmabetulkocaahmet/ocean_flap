@@ -1,0 +1,7 @@
+{
+  "name": "Ocean Flap AI",
+  "description": "Derin okyanus sularında hayatta kalmaya çalışan bir balık ve her hatanızda sizi iğneleyen bir yapay zeka.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
